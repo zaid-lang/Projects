@@ -1,0 +1,3 @@
+pandas
+scikit-learn
+👉 (Users can install everything with: pip install -r requirements.txt)
